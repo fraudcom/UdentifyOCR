@@ -10,13 +10,13 @@ let package = Package(
     ],
     dependencies: [
         // Specify the dependency on `UdentifyCommons` with its repository URL and version or branch.
-        .package(url: "https://github.com/fraudcom/UdentifyCommons.git", .exact("26.3.0928"))
+        .package(url: "https://github.com/fraudcom/UdentifyCommons.git", .exact("26.4.1119-beta"))
     ],
     targets: [
         .binaryTarget(
             name: "UdentifyOCR",
-            url: "https://api.github.com/repos/fraudcom/mobile/releases/assets/595145239.zip",
-            checksum: "f4575f8db72ccb2ec8efd2ccf9c8a0571c7a5c1f2c26e65e111c7eeaca549c00"
+            url: "https://api.github.com/repos/fraudcom/mobile/releases/assets/768243642.zip",
+            checksum: "2433ec3510f738e345275209397d9f6398bb6ffd37b746b2649f0e9a0f209dd8"
         )
     ]
 )
